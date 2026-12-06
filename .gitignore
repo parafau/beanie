@@ -1,0 +1,10 @@
+#virtual environment
+env/
+
+#models
+models/*
+!models/.gitignore
+
+
+test files
+test-assets/
