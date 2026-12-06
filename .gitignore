@@ -5,6 +5,9 @@ env/
 models/*
 !models/.gitignore
 
-
-test files
+#test files
 test-assets/
+
+#storage
+storage/*
+!storage/.gitignore
